@@ -112,7 +112,9 @@ An Android APK analysis and reverse-engineering project. Contributions include f
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=soorajsomans&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=soorajsomans&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&hide_border=true"
+       alt="Sooraj's GitHub Activity Graph"
+       width="100%" />
 </div>
 
 <div align="center">
