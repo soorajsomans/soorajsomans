@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Sooraj Soman — Lead Software Engineer</title>
+  <desc id="desc">A dark terminal-inspired banner highlighting Go, Kubernetes, Linux and open source.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D17"/>
+      <stop offset="1" stop-color="#101D32"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58A6FF"/>
+      <stop offset="1" stop-color="#7EE787"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#8B949E" stroke-opacity=".10" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+  <circle cx="1060" cy="70" r="170" fill="#1F6FEB" opacity=".10"/>
+  <circle cx="1110" cy="250" r="140" fill="#3FB950" opacity=".08"/>
+  <rect x="58" y="47" width="1084" height="206" rx="16" fill="#0D1117" fill-opacity=".76" stroke="#30363D"/>
+  <circle cx="88" cy="76" r="6" fill="#FF7B72"/>
+  <circle cx="110" cy="76" r="6" fill="#D29922"/>
+  <circle cx="132" cy="76" r="6" fill="#3FB950"/>
+  <text x="82" y="130" fill="#8B949E" font-family="JetBrains Mono, Consolas, monospace" font-size="18">$ whoami</text>
+  <text x="82" y="184" fill="#F0F6FC" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="700">SOORAJ SOMAN</text>
+  <rect x="83" y="202" width="410" height="3" rx="2" fill="url(#accent)"/>
+  <text x="84" y="232" fill="#C9D1D9" font-family="Inter, Arial, sans-serif" font-size="19">Lead Software Engineer  ·  Open Source Maintainer</text>
+  <text x="820" y="145" fill="#58A6FF" font-family="JetBrains Mono, Consolas, monospace" font-size="21">Go</text>
+  <text x="875" y="145" fill="#8B949E" font-family="JetBrains Mono, Consolas, monospace" font-size="18">/</text>
+  <text x="900" y="145" fill="#7EE787" font-family="JetBrains Mono, Consolas, monospace" font-size="21">Kubernetes</text>
+  <text x="820" y="181" fill="#8B949E" font-family="JetBrains Mono, Consolas, monospace" font-size="18">Linux  ·  Backend  ·  Open Source</text>
+</svg>
